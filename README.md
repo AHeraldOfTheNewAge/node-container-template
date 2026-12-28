@@ -1,4 +1,5 @@
 # node-container-template
+This is a template git repo specifically made to do node stuff inside a container.. so the host device stays clean(and secure?) of packages and all..
 
 ## Create the image
 docker build -t imageName .
